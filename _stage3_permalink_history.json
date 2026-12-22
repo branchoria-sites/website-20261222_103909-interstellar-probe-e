@@ -1,0 +1,23 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Interstellar_probe_engineering_295dd2": {
+      "permalink": "/can-engineering-build-a-probe-that/",
+      "title": "Can engineering build a probe that reaches another star?"
+    },
+    "Interstellar_probe_engineering_295dd2_index": {
+      "permalink": "/interstellar-probe-engineering/contents/",
+      "title": "Interstellar Probe Engineering: All Topics"
+    },
+    "Interstellar_probe_engineering_295dd2_precursor_probe_missions_91eda3": {
+      "permalink": "/precursor-probes/",
+      "title": "What can a 200 au probe prove before starflight?"
+    },
+    "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7": {
+      "permalink": "/which-starship-propulsion-could-actually/",
+      "title": "Which starship propulsion could actually be built first?"
+    }
+  },
+  "records": []
+}

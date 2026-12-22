@@ -1,0 +1,689 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 0,
+ "pages": [
+  {
+   "url": "/can-engineering-build-a-probe-that/",
+   "title": "Can engineering build a probe that reaches another star?",
+   "description": "Interstellar probe engineering is the attempt to design a spacecraft that can cross the gap between the Sun’s neighbourhood and another star, or at least...",
+   "word_count": 1996,
+   "section_count": 12,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The nearest star is still a 4.24-light-year engineering problem"
+    },
+    {
+     "level": 2,
+     "text": "Propulsion: fusion, antimatter, pulses and beams"
+    },
+    {
+     "level": 3,
+     "text": "Fusion rockets: Daedalus and Icarus"
+    },
+    {
+     "level": 3,
+     "text": "Antimatter and nuclear pulse: high energy, harder engineering"
+    },
+    {
+     "level": 3,
+     "text": "Sails and beam-driven craft: external power, no free braking"
+    },
+    {
+     "level": 2,
+     "text": "Surviving the trip: dust, radiation, heat and time"
+    },
+    {
+     "level": 2,
+     "text": "Deceleration and arrival are harder than launch"
+    },
+    {
+     "level": 2,
+     "text": "Communication, navigation and autonomy"
+    },
+    {
+     "level": 2,
+     "text": "What “interstellar probe” means today"
+    },
+    {
+     "level": 2,
+     "text": "Reading TRL honestly"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 59,
+    "inference": 15,
+    "speculation": 7,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/precursor-probes/",
+   "title": "What can a 200 au probe prove before starflight?",
+   "description": "Before any starship, a probe could reach 200 au within a career and flight-test the technologies starflight needs.",
+   "word_count": 1528,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The Interstellar Probe concept is a solar-Oberth mission"
+    },
+    {
+     "level": 2,
+     "text": "Why 200 au is not a starflight milestone"
+    },
+    {
+     "level": 2,
+     "text": "What a 200 au precursor can prove"
+    },
+    {
+     "level": 2,
+     "text": "What it would not prove"
+    },
+    {
+     "level": 2,
+     "text": "The honest way to use a 200 au precursor"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 53,
+    "inference": 13,
+    "reported_fact": 3
+   }
+  },
+  {
+   "url": "/which-starship-propulsion-could-actually/",
+   "title": "Which starship propulsion could actually be built first?",
+   "description": "Fusion pellets, antimatter and laser sails each promise starflight, but they fail in very different places.",
+   "word_count": 1885,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Short verdict: beam first, fusion next, antimatter last"
+    },
+    {
+     "level": 2,
+     "text": "Fusion: credible on paper, brutal in the chamber"
+    },
+    {
+     "level": 2,
+     "text": "Antimatter: best energy density, worst supply chain"
+    },
+    {
+     "level": 2,
+     "text": "Beam sails: the closest thing to a testable flyby"
+    },
+    {
+     "level": 2,
+     "text": "Nuclear pulse and ramjets: why they do not change the ranking"
+    },
+    {
+     "level": 2,
+     "text": "Reading readiness levels honestly"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 0,
+   "unique_sources": 0,
+   "modality_counts": {
+    "statement": 66,
+    "speculation": 7,
+    "inference": 4,
+    "reported_fact": 2
+   }
+  }
+ ],
+ "sources": [],
+ "claims": [
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Voyager 1 is leaving the Solar System at about 17 km/s, a speed that would take roughly 75,000 years to cover 4.24 light-years; credible starflight studies instead rely on fusion, beamed energy or nuclear pulses, and most remain paper designs. The distinction matters because “interstellar probe” today often means a near-term precursor to about 200 astronomical units, not a ship to Proxima Centauri.",
+   "modality": "inference",
+   "markers": [
+    2,
+    6,
+    7,
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "The Alpha Centauri system is the nearest stellar target, at about 4.24 light-years, or roughly 40 trillion kilometres. At 10% of light speed a probe would need about 42 years to get there; at 20% it would need about 21 years.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Chemical engines have exhaust speeds of only a few kilometres per second; fusion products could in principle leave at tens of thousands of kilometres per second, but only if a practical reaction chamber and nozzle can turn thermonuclear yield into directed thrust. A simple energy check shows the scale: accelerating 1 kg to 0.1c requires about 125 gigawatt-hours of kinetic energy, and to 0.2c about 500 gigawatt-hours.",
+   "modality": "speculation",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "It envisaged a two-stage vehicle of tens of thousands of tonnes, driven by inertially confined fusion pellets and reaching about 12% of light speed, enough for a roughly 50-year crossing to a star about 6 light-years away. Daedalus was a serious engineering exercise, not a flight proposal: it assumed pellet gain, reaction-chamber survival, magnetic thrust conversion and space assembly on a scale never attempted.",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Project Icarus was formed later as a redesign of Daedalus using more current or near-future technology and a broader design brief. Its value is as a stress test: it exposes how many assumptions sit inside a fusion starship, from fuel production and storage to radiators, neutron shielding and the mass of the magnetic nozzle.",
+   "modality": "statement",
+   "markers": [
+    5,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Orion remains a study concept, not a flight-ready architecture.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Breakthrough Starshot is the best-known example: gram-scale sails pushed by a phased laser array toward Alpha Centauri at up to about 20% of light speed, with a crossing time of roughly 20 years. The appeal is that the probe carries almost no propellant.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Radiator area scales with temperature, and a hot, compact power source is not automatically a small one.",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Daedalus was designed as a fast flyby, and Starshot is explicitly a flyby architecture. A flyby can tolerate a short observation window and a high-speed encounter.",
+   "modality": "statement",
+   "markers": [
+    1,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "That is why target selection is entangled with propulsion: a flyby can target a nearby star or exoplanet system, whereas atmospheric spectroscopy or long-duration imaging of Proxima b would require a much harder arrival and pointing capability.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "NASA and the Johns Hopkins Applied Physics Laboratory have studied an Interstellar Probe concept that would reach about 200 au in roughly 15 years, using a powerful launch vehicle and a close solar pass to gain speed. Its goal is to study the heliosphere and the local interstellar medium, not to reach another star.",
+   "modality": "inference",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "A 1999 NASA study pursued a similar 200-au precursor architecture. These missions matter because they would exercise the communications, power, thermal and autonomy technologies needed for a star probe while staying within a plausible mission lifetime.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "The Interstellar Mapping and Acceleration Probe, or IMAP, is a heliophysics mission near Earth that studies the boundary of the heliosphere; it is not an interstellar voyager. Voyager 1 and 2 are genuine precursors because they have entered interstellar space, but they are powered by radioisotope thermoelectric generators, travel at about 17 km/s and have no ability to steer toward another star. Recent mission-design papers continue to frame interstellar exploration as a staged programme, with precursor probes and technology demonstrations before any starflight attempt.",
+   "modality": "inference",
+   "markers": [
+    8,
+    10,
+    11,
+    12
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Daedalus and Icarus are detailed paper studies with ambitious assumptions about fusion pellets, magnetic nozzles and space manufacturing. Starshot has laboratory-scale sail and laser work behind it, but the integrated system has not been demonstrated. The 200-au Interstellar Probe is a mission concept, not a selected and funded flight.",
+   "modality": "inference",
+   "markers": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/can-engineering-build-a-probe-that/",
+   "text": "Credible engineering studies include the BIS Daedalus design, Project Icarus, and the near-term heliospheric precursor concepts. NASA’s early-stage innovation programmes can support concept work, but a study award is not a commitment to build.",
+   "modality": "statement",
+   "markers": [
+    5,
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "The Johns Hopkins Applied Physics Laboratory–led Interstellar Probe concept is designed to reach about 200 au in roughly 15 years using a close solar pass for a gravity assist. That is less than 0.1% of the distance to Alpha Centauri.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "Its value is therefore as a science mission and a flight testbed for systems engineering, not as a demonstration of fusion, antimatter or beam propulsion.",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "The current NASA and Johns Hopkins concept is a heliosphere and local-interstellar-medium mission: it would travel roughly 200 astronomical units from the Sun, where one astronomical unit (au) is the Earth–Sun distance, and send data back from a region beyond the boundary of the Sun’s wind-dominated bubble. A 200 au distance is about 30 billion kilometres, or roughly 27.7 light-hours one way.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "Published descriptions of the concept point to a powerful launch vehicle followed by a close solar pass, using the Sun’s gravity to bend and accelerate the probe on its outward trajectory. This is a solar Oberth manoeuvre: a burn near perihelion adds energy at the point where the spacecraft is moving fastest, so a relatively modest propulsion stage can produce a much larger escape speed.",
+   "modality": "reported_fact",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "The science case is the heliosphere and the very local interstellar medium: how the solar wind interacts with interstellar gas and cosmic rays, and what the material just outside the Sun’s bubble looks like. That is why the mission can be compelling even though it does not test starflight propulsion.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "A 200 au degree of progress covers about 0.075% of that distance. Put another way: if a spacecraft averaged the 200-au mission’s roughly 13 au per year, it would need about 20,000 years to reach the nearest star.",
+   "modality": "inference",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "Starflight studies talk about 10–20% of the speed of light, or 30,000–60,000 km/s, thousands of times faster. The gap is not one generation of nuclear batteries; it is a different propulsion regime with different dust erosion, radiation, shielding and thermal problems.",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "It would prove that a spacecraft can survive the heat and pointing loads of a solar Oberth trajectory, then operate reliably after the pass. Long-life power and thermal control beyond the heliosphere.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "A 15-year mission would retire long-life power-system and thermal-design risks that are even more acute on a star probe. Communications and autonomy at long light time.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "It must point, manage faults and collect data with onboard autonomy, and the ground segment must handle a very weak, slowly varying link. That is directly relevant to starflight, even though star distances are far greater.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "Crossing the heliosphere and sampling interstellar gas, dust and cosmic rays at 200 au would give engineers and scientists the first direct data from that region on parameters such as particle flux, dust density and plasma conditions. Models of drag, erosion and shielding for future star probes depend on those boundary conditions.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "That is a useful constraint for later star-probe payloads, though not a propulsion advance. Programmatic and operational learning.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "It builds a team and a mission heritage that later, more ambitious probes can reuse.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "It does not require fusion gain, magnetic nozzles, antimatter production, pellet injection or a laser array. Those systems must be demonstrated separately.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "At tens of kilometres per second, time dilation and Doppler shifts are negligible compared with starflight at 0.1c. A precursor cannot tell engineers how a sail or shield behaves when interstellar grains arrive at a substantial fraction of light speed.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "A precursor does not exercise that problem. It would not prove interstellar-dust survival at starflight speed.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "The erosion and shielding problem scales strongly with speed, so the precursor’s environment is not a substitute for a dedicated high-speed dust test. It would not deliver exoplanet imaging or target science.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "Star-probe target selection and imaging are separate design problems. It would not prove multi-decade self-repair.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "That would produce scientific knowledge and operational experience that no laboratory test can replace. It would also give engineers a realistic benchmark for power, thermal, communications and autonomy requirements on a future star probe.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/precursor-probes/",
+   "text": "The propulsion gap remains enormous: fusion, antimatter and beam-sail concepts each have their own bottlenecks, and none is tested by a solar-Oberth precursor. The useful programme therefore has two tracks.",
+   "modality": "inference",
+   "markers": [
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "A beam sail moves the power source off the vehicle, which removes the need to carry a reactor; a fusion rocket carries its own energy source but must make fusion work as a lightweight thruster; an antimatter rocket carries the best energy-per-mass source we know of, but depends on a supply chain that does not yet exist.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "The decisive problems are the beam array, sail survival, pointing and the fact that an Earth-based beam gives a one-way boost: stopping at the target needs another mechanism. Fusion rocket: credible on paper, hardest to integrate.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "The bottleneck is not the fuel alone; it is the mass of everything needed to make fusion thrust. Antimatter: highest energy density, weakest supply chain.",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Antimatter-catalysed fusion could reduce ignition demands, yet it still requires antimatter that is scarce today. Nuclear pulse: high thrust, different problem.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Orion-style pulsed propulsion avoids some fusion-confinement issues by using small nuclear explosions and a pusher plate, but repeated shock, ablation and policy constraints keep it far from a flight programme.",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Project Daedalus, the British Interplanetary Society study from the 1970s, remains the reference point: it envisaged a two-stage uncrewed flyby of Barnard’s Star, using inertially confined fusion pellets and reaching roughly 12% of light speed. That performance is extraordinary on paper, but the vehicle was enormous, assembled in space and dependent on technologies that had not been demonstrated.",
+   "modality": "inference",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Project Icarus was later set up to redesign Daedalus around more current or near-future technology and a wider design brief. Its value is diagnostic: it exposes how many assumptions sit inside a fusion starship.",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "It is simply an integrated engineering problem that has never been closed.",
+   "modality": "statement",
+   "markers": [
+    2,
+    5
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Annihilating matter with antimatter converts rest mass directly into energy, so a tiny amount of fuel can in principle release far more energy than a chemical or fusion reaction of the same mass. That is why antimatter appears in almost every serious comparison of very-high-speed starflight.",
+   "modality": "speculation",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "A NASA technical report on antimatter requirements and energy costs makes the supply problem explicit: producing and handling useful quantities is enormously expensive in energy and infrastructure.",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "The products include charged pions, gamma rays and neutrinos; neutrinos escape and carry energy away, while gamma rays and neutrons are penetrating and demand shielding. A practical engine would need to convert the charged products into directed thrust while absorbing or rejecting the rest.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Antimatter-catalysed fusion is a middle path: a small amount of antimatter helps ignite a larger fusion fuel mass, reducing the ignition problem but not eliminating the need for fusion fuel, reaction hardware or antimatter production.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Instead of putting the energy source on the spacecraft, an emitter on Earth or in the Solar System sends a laser, microwave or particle beam to the vehicle. A sail reflects or absorbs the beam and gains momentum; a laser-electric craft might convert beamed power into electricity and drive an ion thruster.",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Breakthrough Starshot-style proposals imagine gram-scale sails accelerated to a substantial fraction of light speed for a flyby of Alpha Centauri. The appeal is that the probe does not carry a reactor or propellant tank.",
+   "modality": "speculation",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "The beam also spreads with distance, so the useful push happens near the source, not all the way to the target.",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Laser-electric or pellet-fed craft are slower and heavier, but they can use beamed power or reaction mass for longer, and they are easier to imagine as precursors to an onboard propulsion system.",
+   "modality": "speculation",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "It also raises legal and political constraints around nuclear explosions in space. Orion is therefore a useful proof that high-performance nuclear propulsion has been thought through, not a shortcut around the beam-versus-fusion comparison.",
+   "modality": "inference",
+   "markers": [
+    7
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "It remains speculative and depends on fusion performance far beyond current capability. It is worth knowing because it is a common science-fiction trope, but it does not make fusion easier in the near term; it adds a collection and drag problem on top.",
+   "modality": "speculation",
+   "markers": [
+    8
+   ],
+   "refs": []
+  },
+  {
+   "page": "/which-starship-propulsion-could-actually/",
+   "text": "Beam sails have subscale laboratory and concept work behind them, but no integrated laser-array and sail mission. Fusion has detailed design studies but no compact, high-gain flight thruster. Antimatter has physics and production research but no mission-scale supply or storage system. Nuclear pulse has study concepts but no flight programme.",
+   "modality": "statement",
+   "markers": [
+    1,
+    5,
+    6,
+    7,
+    9
+   ],
+   "refs": []
+  }
+ ]
+}

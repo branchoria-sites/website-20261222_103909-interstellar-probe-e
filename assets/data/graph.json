@@ -1,0 +1,54 @@
+{
+ "nodes": [
+  {
+   "id": "/can-engineering-build-a-probe-that/",
+   "label": "Can engineering build a probe that reaches another star?",
+   "kind": "page",
+   "words": 1996
+  },
+  {
+   "id": "/precursor-probes/",
+   "label": "What can a 200 au probe prove before starflight?",
+   "kind": "page",
+   "words": 1528
+  },
+  {
+   "id": "/which-starship-propulsion-could-actually/",
+   "label": "Which starship propulsion could actually be built first?",
+   "kind": "page",
+   "words": 1885
+  }
+ ],
+ "edges": [
+  {
+   "source": "/can-engineering-build-a-probe-that/",
+   "target": "/precursor-probes/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-engineering-build-a-probe-that/",
+   "target": "/which-starship-propulsion-could-actually/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/precursor-probes/",
+   "target": "/can-engineering-build-a-probe-that/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/precursor-probes/",
+   "target": "/which-starship-propulsion-could-actually/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-starship-propulsion-could-actually/",
+   "target": "/can-engineering-build-a-probe-that/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-starship-propulsion-could-actually/",
+   "target": "/precursor-probes/",
+   "kind": "links_to"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "links_scanned": 28,
+  "unreadable_destination_total": 9,
+  "links": [
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Interstellar\\_probe",
+      "target": "https://en.wikipedia.org/wiki/Interstellar_probe",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Interstellar\\_Probe\\_(spacecraft)",
+      "target": "https://en.wikipedia.org/wiki/Interstellar_Probe_(spacecraft)",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://handwiki.org/wiki/Engineering:Interstellar\\_Probe\\_(1999)",
+      "target": "https://handwiki.org/wiki/Engineering:Interstellar_Probe_(1999)",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://reference-global.com/article/10.2478/arsa-2023-0003",
+      "target": "https://reference-global.com/article/10.2478/arsa-2023-0003",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://interstellarresearchcentre.org/projecticarus",
+      "target": "https://interstellarresearchcentre.org/projecticarus",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://interstellarprobe.jhuapl.edu/Science/",
+      "target": "https://interstellarprobe.jhuapl.edu/Science/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Project\\_Daedalus",
+      "target": "https://en.wikipedia.org/wiki/Project_Daedalus",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Voyager\\_program",
+      "target": "https://en.wikipedia.org/wiki/Voyager_program",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Project\\_Icarus\\_%28interstellar%29",
+      "target": "https://en.wikipedia.org/wiki/Project_Icarus_%28interstellar%29",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://en.wikipedia.org/wiki/Interstellar\\_Mapping\\_and\\_Acceleration\\_Probe",
+      "target": "https://en.wikipedia.org/wiki/Interstellar_Mapping_and_Acceleration_Probe",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://www.sciencedirect.com/science/article/pii/S0094576522001503",
+      "target": "https://www.sciencedirect.com/science/article/pii/S0094576522001503",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2.md",
+      "anchor": "https://www.sciencedirect.com/science/article/pii/S0094576522003484",
+      "target": "https://www.sciencedirect.com/science/article/pii/S0094576522003484",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_precursor_probe_missions_91eda3.md",
+      "anchor": "https://en.wikipedia.org/wiki/Interstellar\\_probe",
+      "target": "https://en.wikipedia.org/wiki/Interstellar_probe",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_precursor_probe_missions_91eda3.md",
+      "anchor": "https://en.wikipedia.org/wiki/Interstellar\\_travel",
+      "target": "https://en.wikipedia.org/wiki/Interstellar_travel",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_precursor_probe_missions_91eda3.md",
+      "anchor": "http://www.niac.usra.edu/files/studies/final\\_report/4Landis.pdf",
+      "target": "http://www.niac.usra.edu/files/studies/final_report/4Landis.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_precursor_probe_missions_91eda3.md",
+      "anchor": "https://doi.org/10.2514/1.a35539",
+      "target": "https://doi.org/10.2514/1.a35539",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://en.wikipedia.org/wiki/Antimatter\\_propulsion\\_spacecraft",
+      "target": "https://en.wikipedia.org/wiki/Antimatter_propulsion_spacecraft",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://www.cambridge.org/core/journals/laser-and-particle-beams/article/abs/fusion-reactions-and-matterantimatter-annihilation-for-space-propulsion/1EF838A35E86DCB8D1E58507FE70551C",
+      "target": "https://www.cambridge.org/core/journals/laser-and-particle-beams/article/abs/fusion-reactions-and-matterantimatter-annihilation-for-space-propulsion/1EF838A35E86DCB8D1E58507FE70551C",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://www.hilarispublisher.com/articles/104133/advanced-propulsion-systems-for-interstellar-travel-a-comparative-analysis-of-fusion-vs-antimatter-drives",
+      "target": "https://www.hilarispublisher.com/articles/104133/advanced-propulsion-systems-for-interstellar-travel-a-comparative-analysis-of-fusion-vs-antimatter-drives",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://www.scientificamerican.com/article/antimatter-and-fusion/",
+      "target": "https://www.scientificamerican.com/article/antimatter-and-fusion/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://en.wikipedia.org/wiki/Fusion\\_rocket",
+      "target": "https://en.wikipedia.org/wiki/Fusion_rocket",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://en.wikipedia.org/wiki/Beam-powered\\_propulsion",
+      "target": "https://en.wikipedia.org/wiki/Beam-powered_propulsion",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://en.wikipedia.org/wiki/Interstellar\\_travel",
+      "target": "https://en.wikipedia.org/wiki/Interstellar_travel",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://en.wikipedia.org/wiki/Bussard\\_ramjet",
+      "target": "https://en.wikipedia.org/wiki/Bussard_ramjet",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "http://hdl.handle.net/2060/19990110316",
+      "target": "http://hdl.handle.net/2060/19990110316",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://worldbuilding.stackexchange.com/questions/170284/fusion-or-antimatter-powered-propulsion-which-one-will-we-likely-develop-first",
+      "target": "https://worldbuilding.stackexchange.com/questions/170284/fusion-or-antimatter-powered-propulsion-which-one-will-we-likely-develop-first",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://www.researchgate.net/publication/231788463\\_Fusion\\_reactions\\_and\\_matter-antimatter\\_annihilation\\_for\\_space\\_propulsion",
+      "target": "https://www.researchgate.net/publication/231788463_Fusion_reactions_and_matter-antimatter_annihilation_for_space_propulsion",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "anchor": "https://www.researchgate.net/publication/385704360\\_Comparison\\_of\\_Propulsion\\_Options\\_for\\_Interplanetary\\_Missions",
+      "target": "https://www.researchgate.net/publication/385704360_Comparison_of_Propulsion_Options_for_Interplanetary_Missions",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "freecode-20261222-s2-interstellar-probe-engineering",
+  "pages_read": 4,
+  "status": "measured"
+}

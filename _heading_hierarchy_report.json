@@ -1,0 +1,411 @@
+{
+  "site_id": "freecode-20261222-s2-interstellar-probe-engineering",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Interstellar_probe_engineering_295dd2.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can engineering build a probe that reaches another star?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 806,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4340,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4485,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The nearest star is still a 4.24-light-year engineering problem",
+            "position": 5420,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Propulsion: fusion, antimatter, pulses and beams",
+            "position": 8491,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Fusion rockets: Daedalus and Icarus",
+            "position": 9528,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Antimatter and nuclear pulse: high energy, harder engineering",
+            "position": 12755,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Sails and beam-driven craft: external power, no free braking",
+            "position": 14516,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Surviving the trip: dust, radiation, heat and time",
+            "position": 17152,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Deceleration and arrival are harder than launch",
+            "position": 19706,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Communication, navigation and autonomy",
+            "position": 24275,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What “interstellar probe” means today",
+            "position": 25379,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading TRL honestly",
+            "position": 31651,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 39500,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Patent Print - NASA/Mariner/Ranger/Space Probe - Vintage Poster Wall Art - A4",
+            "position": 44704,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "NASA Mars Lander Perseverance Space exploration A4 repro poster Choice of frame",
+            "position": 49272,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Space Probe Taurus Movie Photo / Poster Up To 36\"",
+            "position": 54197,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Venera 9 Space Probe Framed Wall Art Poster Print Picture",
+            "position": 58309,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 61618,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 20,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Interstellar_probe_engineering_295dd2_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Interstellar Probe Engineering: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Interstellar Probe Engineering",
+            "position": 52,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Interstellar_probe_engineering_295dd2_precursor_probe_missions_91eda3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What can a 200 au probe prove before starflight?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1060,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1205,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2187,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The Interstellar Probe concept is a solar-Oberth mission",
+            "position": 5111,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why 200 au is not a starflight milestone",
+            "position": 9450,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What a 200 au precursor can prove",
+            "position": 13229,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What it would not prove",
+            "position": 20722,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The honest way to use a 200 au precursor",
+            "position": 28443,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 31517,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Voyager 1 Space Probe Poster Wall Art Poster Print Home Decor Gift Idea",
+            "position": 37093,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Patent Print - NASA/Mariner/Ranger/Space Probe - Vintage Poster Wall Art - A4",
+            "position": 42034,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Venera 9 Space Probe Framed Wall Art Poster Print Picture",
+            "position": 46154,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "NASA Mars Lander Perseverance Space exploration A4 repro poster Choice of frame",
+            "position": 50704,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 54824,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Interstellar_probe_engineering_295dd2_starflight_propulsion_options_ce40f7.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Which starship propulsion could actually be built first?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 979,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1973,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 2118,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Short verdict: beam first, fusion next, antimatter last",
+            "position": 3066,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fusion: credible on paper, brutal in the chamber",
+            "position": 13731,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Antimatter: best energy density, worst supply chain",
+            "position": 20639,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Beam sails: the closest thing to a testable flyby",
+            "position": 29090,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Nuclear pulse and ramjets: why they do not change the ranking",
+            "position": 35823,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Reading readiness levels honestly",
+            "position": 39271,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 45026,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Patent Print - NASA/Mariner/Ranger/Space Probe - Vintage Poster Wall Art - A4",
+            "position": 50230,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Voyager 1 Space Probe Poster Wall Art Poster Print Home Decor Gift Idea",
+            "position": 54772,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Space Probe Taurus Movie Photo / Poster Up To 36\"",
+            "position": 59673,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Venera 9 Space Probe Framed Wall Art Poster Print Picture",
+            "position": 63785,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 67094,
+            "id": null
+          }
+        ],
+        "measured_zero": false,
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}
