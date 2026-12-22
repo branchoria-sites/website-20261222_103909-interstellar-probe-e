@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://interstellar-probe-engineering.branchoria.com/sitemap.xml
+Sitemap: https://interstellar-probe-engineering.branchoria.com/sitemap.xml
